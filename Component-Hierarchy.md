@@ -2,5 +2,8 @@
 
 ## Landing Page Hierarchy (Signed Out)
 
-* App
-  * Hi
+* Root
+  * App
+    * CoverScroller
+    * Search
+    * SongList
