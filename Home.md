@@ -8,4 +8,4 @@ Welcome to the groundpound wiki!
 + [[Schema]](https://github.com/baircave/groundpound/wiki/Database-Schema)
 + [[Routes]](https://github.com/baircave/groundpound/wiki/Routes)
 + [[Sample State]](https://github.com/baircave/groundpound/wiki/Sample-State)
-+ 
++ [[Component Hierarchy]](https://github.com/baircave/groundpound/wiki/Component-Hierarchy-with-Wireframes)
