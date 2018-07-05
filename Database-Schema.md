@@ -23,6 +23,7 @@
 | track_url          | string    | not null, AWS hosted  |
 | artist_id          | integer   | not null, foreign key  |
 | description        | string    | not null  |
+| artwork_img_url    | string    | optional  |
 | download_url       | string    | optional  |
 | title              | string    | not null, indexed  |
 | created_at         | datetime  | not null  |
