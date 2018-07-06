@@ -1,1 +1,5 @@
-TBD
+# Routes
+
+## HTML 
+
+* `GET /` `StaticPagesController#root`
