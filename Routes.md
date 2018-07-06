@@ -33,4 +33,4 @@
 * `/upload` - upload form
 * `/tracks/:trackId` - track show
 
-Note: Frontend routes don't include many forms (edit/login/signup) since these are handled by modals. 
+Note: Frontend routes doesn't include many forms (edit/login/signup) since these are handled by modals. 
