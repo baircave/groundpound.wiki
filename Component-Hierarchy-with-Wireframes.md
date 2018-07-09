@@ -8,6 +8,7 @@
     * `CoverScroller`
     * `Search`
     * `Main`
+      * ^ This component concerns almost all of the content on the page
     * `CurrentlyPlayingFooter`
 
 ## CoverScroller
@@ -25,12 +26,32 @@ The modal which contains the sign up/log in form will contain the following:
 ### Stream Page
 ![Stream Page](https://i.imgur.com/13INJ0N.png)
 
-* `TrackIndexContainer` + `TrackIndex`
-
-
+* `MainStream`
+  * `TrackIndexContainer` + `TrackIndex`
+    * Route: `/#/stream`
+    * State: `tracks`, `users`
+    * `Track`
+      * State: `tracks[:id]`, `users[:id]`
+* `Sidebar`
+  * `StatsContainer` + `Stats`
+    * State: `users`
 
 ### User Page
 ![User Page](https://i.imgur.com/KdlmBRi.png)
+
+Route: `/#/users/:userId` (or a custom, user-made URL)
+* `ProfileCover`
+  * State: `users[:id]`
+* `MainStream`
+  * `TrackIndexContainer` + `TrackIndex`
+    * State: `tracks`, `users`
+    * `Track`
+      * State: `tracks[:id]`, `users[:id]`
+    * Track index on this page contains tracks created/reposted by this particular user
+* `Sidebar`
+  * `ProfileBio` 
+    * State: `users[:id]`
+
 
 ### Track Page
 ![Track Page](https://i.imgur.com/D4Wnmnp.png)
