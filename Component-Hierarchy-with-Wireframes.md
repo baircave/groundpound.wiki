@@ -1,12 +1,15 @@
 # React Component Hierarchy with Wireframes
 
-## Landing Page Hierarchy (Signed Out)
+## Landing Page Hierarchy
 
 * Root
   * App
     * CoverScroller
     * Search
-    * TrackIndex
+    * Main
+    * CurrentlyPlayingFooter
+
+## Tracks
 
 
 
