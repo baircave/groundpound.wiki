@@ -34,6 +34,7 @@
 | Column Name        | Data Type |  Details  |
 | -------------      |:---------:| -----:|
 | id                 | integer   | not null, primary key |
+| author_id          | integer   | not null, foreign key |
 | track_id           | integer   | not null, foreign key  |
 | parent_comment_id  | integer   | optional, foreign key  |
 | body               | string    | not null  |
