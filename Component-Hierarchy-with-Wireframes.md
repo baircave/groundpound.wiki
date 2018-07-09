@@ -9,6 +9,13 @@
     * Main
     * CurrentlyPlayingFooter
 
+## CoverScroller
+
+The CoverScroller component contains components which reveal modals for signing up/logging in.
+The modal which contains the sign up/log in form will contain the following:
+* SessionButtonsContainer + SessionButtons
+  * State: session
+
 ## Tracks
 
 
