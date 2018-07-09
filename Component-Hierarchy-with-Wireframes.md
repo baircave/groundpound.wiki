@@ -56,10 +56,10 @@ Route: `/#/users/:userId` (or a custom, user-made URL)
 ### Track Page
 ![Track Page](https://i.imgur.com/D4Wnmnp.png)
 *  `TrackShowContainer`, `TrackShow`
-  * Route: `/#/tracks/:trackId` (or a custom, user-made URL)
-  * State: `tracks`
-  * `CommentIndexContainer`, `CommentIndex`
-    * `Comment`
+  *  Route: `/#/tracks/:trackId` (or a custom, user-made URL)
+  *  State: `tracks`
+  *  `CommentIndexContainer`, `CommentIndex`
+    *  `Comment`
 
 ### Upload Page
 ![Upload Page](https://i.imgur.com/znSmDhM.png)
