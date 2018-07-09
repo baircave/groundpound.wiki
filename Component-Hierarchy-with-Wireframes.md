@@ -6,7 +6,7 @@
   * App
     * CoverScroller
     * Search
-    * SongList
+    * TrackIndex
 
 
 
