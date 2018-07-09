@@ -38,17 +38,20 @@
         id: 1, 
         track_id: 1, 
         body: "I first heard this track in a movie",
+        author_id: 2
       },
       2: {
         id: 2,
         track_id: 1,
         parent_comment_id: 1,
-        body: "This song's never been in a movie"
+        body: "This song's never been in a movie",
+        author_id: 1
       }
     }
   },
   ui: {
     loading: true/false
+    currentlyPlaying: 1
   },
   errors: {
     login: ["Incorrect username/password combination"],
