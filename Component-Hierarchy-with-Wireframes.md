@@ -25,6 +25,8 @@ The modal which contains the sign up/log in form will contain the following:
 ### Stream Page
 ![Stream Page](https://i.imgur.com/13INJ0N.png)
 
+* TrackIndexContainer + TrackIndex
+
 
 
 ### User Page
