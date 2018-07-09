@@ -3,7 +3,6 @@
 ## Landing Page Hierarchy
 
 ![Landing Page](https://i.imgur.com/x3H8iQr.png)
-
 * Root
   * App
     * CoverScroller
