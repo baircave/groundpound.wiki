@@ -59,7 +59,12 @@ Route: `/#/users/:userId` (or a custom, user-made URL)
   * Route: `/#/tracks/:trackId` (or a custom, user-made URL)
   * State: `tracks`
   * `CommentIndexContainer`, `CommentIndex`
+    * State: `comments`, `users`
     * `Comment`
 
-### Upload Page
+
+### Upload/Edit Track Page
 ![Upload Page](https://i.imgur.com/znSmDhM.png)
+* `TrackFormContainer`, `TrackForm`, `TrackEditFormContainer`
+  * Route: `/#/tracks/new`, `/#/tracks/:trackId/edit`
+  * State: `tracks`
