@@ -1,10 +1,10 @@
-1. New account creation, login, and guest/demo login
-2. A production README 
-3. Hosting on Heroku
-4. Song CRUD
-5. Playing songs with progress bar with continuous play 
-6. Comments
-7. User pages
+1. New account creation, login, and guest/demo login - July 11th, 2018
+2. A production README - July 16th, 2018
+3. Hosting on Heroku - July 16th, 2018
+4. Song CRUD - July 11th, 2018
+5. Playing songs with progress bar with continuous play  - July 13th, 2018
+6. Comments - July 12, 2018
+7. User pages - July 16th, 2018
 
 --BONUS--
 
