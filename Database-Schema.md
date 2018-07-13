@@ -22,7 +22,7 @@
 | id                 | integer   | not null, primary key |
 | track_url          | string    | not null, AWS hosted  |
 | artist_id          | integer   | not null, foreign key  |
-| description        | string    | not null  |
+| description        | string    | optional  |
 | artwork_img_url    | string    | optional  |
 | download_url       | string    | optional  |
 | title              | string    | not null, indexed  |
