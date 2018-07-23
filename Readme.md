@@ -3,7 +3,7 @@
 ![Track Show](https://i.imgur.com/OUaUWAe.png)
 
 ## Summary
-https://groundpound.herokuapp.com
+[Groundpound Live Link](http://groundpound.herokuapp.com)
 
 Groundpound is a web application designed to replicate the experience of [Soundcloud](https://soundcloud.com). The back end was created with Ruby on Rails and the front end with React/Redux. The features currently available to explore include:
 * Account creation, login, and guest/demo login
