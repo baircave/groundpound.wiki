@@ -11,3 +11,18 @@ Groundpound is a web application designed to replicate the experience of [Soundc
 * Track uploads and deletion
 * Commenting on tracks
 * User profile pages
+
+## Upcoming Features
+* Waveforms
+* Timestamped comments and sub-comments
+* Liking/reposting tracks
+* Following users
+* Scheduled uploads
+* Live A/B comparisons of tracks
+* User statistics
+* Playlists
+* Download gates
+
+
+![Account Login](https://i.imgur.com/TwCwVsX.png)
+![Stream Page](https://i.imgur.com/w4ISL3i.png)
