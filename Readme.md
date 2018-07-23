@@ -1,5 +1,5 @@
 # Groundpound
 
-![Track Show](https://imgur.com/OUaUWAe)
+![Track Show](https://i.imgur.com/OUaUWAe.png)
 
 ## Summary
