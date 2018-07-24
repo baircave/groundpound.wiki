@@ -41,7 +41,7 @@ In order to style the playback bar at the bottom, I needed to have DOM elements 
     this.setState({
       curTrackTime: audioEl.currentTime,
       trackLength: audioEl.duration,
-      progPercentage: `${progPercentage}%`
+      progPercentage: ```${progPercentage}%```
     });
   }`
 
