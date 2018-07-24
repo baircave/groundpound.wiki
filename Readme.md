@@ -12,7 +12,7 @@ Groundpound is a web application designed to replicate the experience of [Soundc
 * Commenting on tracks
 * User profile pages
 
-##Languages, Frameworks, Libraries
+## Languages, Frameworks, Libraries
 * Ruby on Rails
 * PostgreSQL
 * React
@@ -20,7 +20,7 @@ Groundpound is a web application designed to replicate the experience of [Soundc
 * jQuery
 * JavaScript
 
-##User Authentication
+## User Authentication
 
 For session login/user authentication, Groundpound uses BCrypt to hash and salt so that the database only stores hashed passwords (and not the passwords themselves). Login credentials are verified in the backend and the current user's ID is bootstrapped to the front end so that features unique to logged in users don't require constant calls to the server.
 
