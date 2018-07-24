@@ -43,7 +43,7 @@ updateTime(e) {
     this.setState({
       curTrackTime: audioEl.currentTime,
       trackLength: audioEl.duration,
-      progPercentage: ```${progPercentage}%```
+      progPercentage: null
     });
   }
 
